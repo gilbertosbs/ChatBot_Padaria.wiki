@@ -16,12 +16,11 @@
 ## ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxgtYtqXrJUrG8-WmoDgcBPlXUc0Y7L2rMrjx50VTBY3wsNF5oyjPLP-J0MVW6W_5kQ7TGAqSj_1j7mKi80fOfycEMYDJ8sOA9AeswfuqB50Au9ij58G_SWrAyHjEoZ4YBMBDkUjHWTwWWOyDzF-JRiKYgyN5sFfh0P4Ip2ELugwG2gNGde4TpRg7d3A/s320/menu3doces.png)
 
 ## CATEGORIA 4 | LANCHES
-## ![]
-## (https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzsdvkY8TqK8Pw3PzFCHV_TUVDf0w1KZBC9I8Pos-nmCmFiPDVeMqgqG3-BgFNCtumTbUEBvVJ2n17APSOi8lQgfNLiqMFpW8kDtbS3lMNi4uKq-Da13nSY3Ox6mSHuYifQO4H15oXLCV1DhIQ5J4q6jwYqg75zpY4idrFiciqwfzSqyZWqmSi_NgNA/s320/menu4lanches.png
+## ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzsdvkY8TqK8Pw3PzFCHV_TUVDf0w1KZBC9I8Pos-nmCmFiPDVeMqgqG3-BgFNCtumTbUEBvVJ2n17APSOi8lQgfNLiqMFpW8kDtbS3lMNi4uKq-Da13nSY3Ox6mSHuYifQO4H15oXLCV1DhIQ5J4q6jwYqg75zpY4idrFiciqwfzSqyZWqmSi_NgNA/s320/menu4lanches.png)
+## 
 
 ## CATEGORIA 5 | PÃES
-## ![]
-## (https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioKZMJv1pjx1xTyUVhLQjaOpSKCwYesMXMzprHIcjWNGP1Tl4mkMAYo0T7odz_ABt4sqm1PnBITKGRs4-P8uOdVpwUkcFV8NEUaS6A8okh2i5Bb6rm_G-m9-okYlFwMASJ1vGc8j0tEqAkf5OOWrwOY03JGjZh_FxiRkmKw38TbTmkWYIAU9c63B8hBA/s320/menu5paes.png
+## ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioKZMJv1pjx1xTyUVhLQjaOpSKCwYesMXMzprHIcjWNGP1Tl4mkMAYo0T7odz_ABt4sqm1PnBITKGRs4-P8uOdVpwUkcFV8NEUaS6A8okh2i5Bb6rm_G-m9-okYlFwMASJ1vGc8j0tEqAkf5OOWrwOY03JGjZh_FxiRkmKw38TbTmkWYIAU9c63B8hBA/s320/menu5paes.png)
 
 ## CATEGORIA 6 | PAES ESPECIAIS
 ## ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUpD1CZ3o9Jru89WcWGkaP89JZNoZMLfE04DAoPvKkAmk8fN6DVPWNF3OnkjnJ2JvRLF9xzgzlw4XPngdvHGQKmxXcgyEm7uEWMu97r_n7osqdB0MwSOKXOYCUPdEUtWpmqH-HDIFBqQ5uHZnICAItQzxhuto3x7EhcV7LGk8Mz7B6e0wEfrRL7dYpRg/s320/menu6paesespeciais.png)
