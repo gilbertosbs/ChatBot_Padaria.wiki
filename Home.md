@@ -1,12 +1,12 @@
-## ## INTERFACE DO CHAT BOT CRIADO DO ZERO UTILIZANDO WATSON ASSISTANT
+## ## **_`****INTERFACE DO CHAT BOT CRIADO DO ZERO UTILIZANDO WATSON ASSISTANT_******`
 
-## INTERFACE INICIAL:
+`******_## INTERFACE INICIAL:_******`
 
 ## ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-ZVvO4ayqlV1hk40vwvWgIhefcGZVZMpO0EXp6jYrNQvCi0rSShWMQDHUxHlPHBZiGWhBu4T4F-TpDpMYTuXQEylDIHF6H6sVmmgYMtDN-Ve_hZIAiVikO1ppxTuyP4_ZxxSKQ5aaii7sdll_mDQiSxT-7cgul1voY2jnTfj24ov0HUUwpyOca5IKmQ/s320/interface%20inicial.png)
 
-## MENU POR CATEGORIAS:
+**_## ## MENU POR CATEGORIAS:_**
 
-## CATEGORIA 1| TORTAS
+_**## CATEGORIA 1| TORTAS**_
 ## ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoIDM2pY5Uytmyk2M8QOpWzdaNftGCw74nZtqUXPDlY20CqH0txCEkhbnBxZnUwzfgBrtXbQzQvJ1sZAmoecI6AtbBpoU3BHwUnGS6q8mmrYE44JZl2nSHb_wVqop9oMiMTU44Jo9C53Qfdm_0zAFMF5H_8GFPA29S6BfzWKZaqtlBq9a-QxKOl8k63w/s320/menu1tortas.png)
 
 ## CATEGORIA 2| BOLOS
