@@ -23,7 +23,7 @@
 ## ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioKZMJv1pjx1xTyUVhLQjaOpSKCwYesMXMzprHIcjWNGP1Tl4mkMAYo0T7odz_ABt4sqm1PnBITKGRs4-P8uOdVpwUkcFV8NEUaS6A8okh2i5Bb6rm_G-m9-okYlFwMASJ1vGc8j0tEqAkf5OOWrwOY03JGjZh_FxiRkmKw38TbTmkWYIAU9c63B8hBA/s320/menu5paes.png)
 
 ## CATEGORIA 6 | PAES ESPECIAIS
-## ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUpD1CZ3o9Jru89WcWGkaP89JZNoZMLfE04DAoPvKkAmk8fN6DVPWNF3OnkjnJ2JvRLF9xzgzlw4XPngdvHGQKmxXcgyEm7uEWMu97r_n7osqdB0MwSOKXOYCUPdEUtWpmqH-HDIFBqQ5uHZnICAItQzxhuto3x7EhcV7LGk8Mz7B6e0wEfrRL7dYpRg/s320/menu6paesespeciais.png)
+## ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGZ5hMfMc0Yv28lZu8lZ2PC7onpmsGF1ME3RgtDYVd3qPCg2uS3bG-nohplqCmOrbjKsCl7J4koI1bHRub8kBP_Z_GvzFyo_hY6R_NZJSfVR51tiAqH9BGLea9f0Q14YokrC2Wr8MN2swuC1VlrrSrHsvpFuQbTEY7EJ-qK7IHA2GOx-ybTeYqmldRFw/s320/outromenuespecialidade.png)
 
 ## CATEGORIA 7 | SALGADOS
 
